@@ -1,6 +1,6 @@
 name = "fireball-scores"
 main = "worker.mjs"
-compatibility_date = "2026-12-04"
+compatibility_date = "2026-12-02"
 
 [assets]
 directory = "./public"
